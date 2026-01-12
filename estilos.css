@@ -1,0 +1,139 @@
+body {
+    font-family: Arial, sans-serif; 
+    background-color: #ffffff;      
+    color: #000000;                 
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header, footer {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eeeeee; 
+}
+footer {
+    border-bottom: none;
+    border-top: 1px solid #eeeeee;
+    margin-top: auto; 
+}
+header h1 {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #cccccc; 
+    border-radius: 8px;       
+    padding: 20px;
+    max-width: 320px;
+    width: 100%;
+    box-shadow: none;         
+}
+h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+#pantalla {
+    width: 100%;
+    padding: 10px;
+    font-size: 36px;
+    text-align: right;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+    box-sizing: border-box;
+}
+.grid-botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin-bottom: 15px;
+}
+button {
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.1s;
+}
+button:hover {
+    background-color: #f0f0f0;
+}
+.boton-operador {
+    background-color: #f8f9fa;
+    color: #000;
+    font-weight: bold;
+}
+.boton-igual {
+    background-color: #333; 
+    color: white;
+    grid-column: span 2;
+    border: 1px solid #333;
+}
+.boton-igual:hover {
+    background-color: #555;
+}
+.boton-limpiar {
+    border: 1px solid #e74c3c;
+    color: #e74c3c;
+    background-color: white;
+}
+.boton-limpiar:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+.boton-navegacion {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #333;
+    color: #333;
+    margin-top: 10px;
+}
+.boton-navegacion:hover {
+    background-color: #333;
+    color: white;
+}
+.grupo-entrada {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+#resultado-edad {
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+.oculto {
+    display: none;
+}

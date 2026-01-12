@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora y Edad</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Herramientas Web</h1>
+    </header>
+    <main>
+        <section id="seccion-calculadora" class="tarjeta">
+            <h2>Calculadora Básica</h2>
+            <input type="text" id="pantalla" readonly value="0">
+            <div class="grid-botones">
+                <button class="boton-limpiar" onclick="limpiarPantalla()">C</button>
+                <button class="boton-operador" onclick="establecerOperacion('factorial')">n!</button>
+                <button class="boton-operador" onclick="establecerOperacion('potencia')">x^y</button>
+                <button class="boton-operador" onclick="establecerOperacion('dividir')">÷</button>
+                <button onclick="agregarNumero('7')">7</button>
+                <button onclick="agregarNumero('8')">8</button>
+                <button onclick="agregarNumero('9')">9</button>
+                <button class="boton-operador" onclick="establecerOperacion('multiplicar')">×</button>
+                <button onclick="agregarNumero('4')">4</button>
+                <button onclick="agregarNumero('5')">5</button>
+                <button onclick="agregarNumero('6')">6</button>
+                <button class="boton-operador" onclick="establecerOperacion('restar')">-</button>
+                <button onclick="agregarNumero('1')">1</button>
+                <button onclick="agregarNumero('2')">2</button>
+                <button onclick="agregarNumero('3')">3</button>
+                <button class="boton-operador" onclick="establecerOperacion('sumar')">+</button>
+                <button onclick="agregarNumero('0')">0</button>
+                <button onclick="agregarNumero('.')">.</button>
+                <button class="boton-igual" onclick="calcular()">=</button>
+            </div>
+            <button class="boton-navegacion" onclick="navegarA('edad')">Ir a Calcular Edad →</button>
+        </section>
+        <section id="seccion-edad" class="tarjeta oculto">
+            <h2>Calcular Edad</h2>
+            <p>Ingresa tu fecha de nacimiento para conocer tu edad exacta.</p>
+            <div class="grupo-entrada">
+                <label for="fecha-nacimiento">Fecha de Nacimiento:</label>
+                <input type="date" id="fecha-nacimiento">
+            </div>
+            <button class="boton-igual" onclick="calcularEdad()">Calcular</button>
+            <div id="resultado-edad"></div>
+            <button class="boton-navegacion" onclick="navegarA('calculadora')">← Volver a Calculadora</button>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Joel Chapalvay
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
